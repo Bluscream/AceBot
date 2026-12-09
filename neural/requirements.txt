@@ -1,4 +1,4 @@
 torch==1.13.1
 torchtext==0.9.1
-sanic==21.12.2
+sanic==24.12.1
 unidecode==1.1.1
